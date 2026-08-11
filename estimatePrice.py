@@ -21,6 +21,6 @@ if __name__ == "__main__":
     try:
         input_user = input("Give me a km value to predict the price: ")
         estimated_price = estimatePrice(theta0, theta1, input_user)
-        print(estimated_price)
+        print(f"The value of the car is approximately {estimated_price:.0f} €")
     except ValueError:
         print("Error: Please enter a valid number.")
